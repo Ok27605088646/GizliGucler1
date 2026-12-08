@@ -1,0 +1,20 @@
+name: GizliGucler
+version: '${project.version}'
+main: com.gizliguc.GizliGucler
+api-version: '1.21'
+description: Her oyuncuya gizli bir element gücü veren mini oyun.
+author: GizliGucler
+
+commands:
+  gizliguc:
+    description: Gizli Güçler ana komutu
+    usage: /<command> <baslat|bitir|durum|bilgi>
+    aliases: [gg]
+  bilgi:
+    description: Tılsım kataloğunu açar (sadece bilgi verir)
+    usage: /<command>
+
+permissions:
+  gizliguc.admin:
+    description: Maçı başlatıp bitirebilir
+    default: op
